@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.nebula.aldystore'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.nebula.aldystore'
+        minSdk 23
+        targetSdk 32
+        versionCode 1
+        versionName '1.0'
+    }
+}
